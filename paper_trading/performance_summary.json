@@ -1,16 +1,17 @@
 {
   "version": "V9-4",
-  "updated_at_utc": "2026-12-04T01:12:45.484069+00:00",
+  "updated_at_utc": "2026-12-05T08:02:22.230584+00:00",
   "rules": {
     "initial_capital_usdt": 100.0,
     "max_positions_per_exit_time": 5,
     "position_fraction_of_starting_equity": 0.2,
     "note": "Forward paper-trading performance; not live executable fills."
   },
-  "total_signals": 408,
+  "total_signals": 464,
   "status_counts": {
     "CLOSED": 378,
-    "WAIT_ENTRY": 30
+    "WAIT_ENTRY": 56,
+    "WAIT_EXIT": 30
   },
   "closed_trades": 378,
   "performance_by_cost": {
