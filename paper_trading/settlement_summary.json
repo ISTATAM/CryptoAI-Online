@@ -1,21 +1,21 @@
 {
   "version": "V9-3",
-  "settled_at_utc": "2026-12-09T11:37:48.712257+00:00",
+  "settled_at_utc": "2026-12-10T14:36:08.193999+00:00",
   "entry_updates": 0,
   "closed_updates": 0,
-  "waiting_entry": 0,
-  "waiting_exit": 5,
-  "already_closed": 506,
+  "waiting_entry": 7,
+  "waiting_exit": 0,
+  "already_closed": 511,
   "status_counts": {
-    "CLOSED": 506,
-    "WAIT_EXIT": 5
+    "CLOSED": 511,
+    "WAIT_ENTRY": 7
   },
   "statistics": {
-    "closed_trades": 506,
-    "win_rate_gross": 0.4901185770750988,
-    "average_net_0_2": 0.0017834719672572715,
-    "average_net_0_3": 0.0007834719672572736,
-    "average_net_0_5": -0.0012165280327427238
+    "closed_trades": 511,
+    "win_rate_gross": 0.4931506849315068,
+    "average_net_0_2": 0.002505217151321913,
+    "average_net_0_3": 0.0015052171513219143,
+    "average_net_0_5": -0.0004947828486780827
   },
   "errors": []
 }
