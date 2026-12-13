@@ -1,76 +1,72 @@
 {
   "version": "V9-2",
-  "recorded_at_utc": "2026-12-12T14:53:17.545203+00:00",
+  "recorded_at_utc": "2026-12-13T13:33:24.342039+00:00",
   "interval": "1d",
   "threshold": 0.7,
-  "liquid_symbols": 142,
-  "successful_scans": 139,
-  "failures": 3,
-  "new_signal_candidates": 1,
+  "liquid_symbols": 116,
+  "successful_scans": 114,
+  "failures": 2,
+  "new_signal_candidates": 2,
   "top_predictions": [
     {
-      "symbol": "PSGUSDT",
-      "ai_score": 0.7273835007173991,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
+      "symbol": "ZAMAUSDT",
+      "ai_score": 0.7779409593347318,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
     },
     {
-      "symbol": "BARDUSDT",
-      "ai_score": 0.6732070779444331,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
+      "symbol": "FETUSDT",
+      "ai_score": 0.7517337567122558,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
     },
     {
-      "symbol": "STRAXUSDT",
-      "ai_score": 0.6609170863724118,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
+      "symbol": "ZROUSDT",
+      "ai_score": 0.6918453442789517,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
     },
     {
-      "symbol": "ACMUSDT",
-      "ai_score": 0.6355563756749762,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
+      "symbol": "ONDOUSDT",
+      "ai_score": 0.6821286843650004,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "ai_score": 0.6764306565209307,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
+    },
+    {
+      "symbol": "NIGHTUSDT",
+      "ai_score": 0.6696653414503502,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "ai_score": 0.6652275368395961,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
     },
     {
       "symbol": "KITEUSDT",
-      "ai_score": 0.6222375881705278,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
+      "ai_score": 0.6637917864452828,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
     },
     {
-      "symbol": "CITYUSDT",
-      "ai_score": 0.6216124712110426,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
+      "symbol": "PENGUUSDT",
+      "ai_score": 0.6600328850351087,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
     },
     {
-      "symbol": "LAZIOUSDT",
-      "ai_score": 0.6208793346315112,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
-    },
-    {
-      "symbol": "COMPUSDT",
-      "ai_score": 0.6048416212054931,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
-    },
-    {
-      "symbol": "PORTOUSDT",
-      "ai_score": 0.5971233882619741,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
-    },
-    {
-      "symbol": "SHELLUSDT",
-      "ai_score": 0.5927802873986898,
-      "signal_open_time": "2026-12-11 00:00:00+00:00"
+      "symbol": "AUDIOUSDT",
+      "ai_score": 0.6482182673208644,
+      "signal_open_time": "2026-12-12 00:00:00+00:00"
     }
   ],
   "failed_symbols": [
     {
-      "symbol": "PREDICTUSDT",
-      "error": "完整歷史 K 線不足：1"
-    },
-    {
-      "symbol": "ANTBUSDT",
-      "error": "完整歷史 K 線不足：23"
-    },
-    {
       "symbol": "MONUSDT",
-      "error": "完整歷史 K 線不足：10"
+      "error": "完整歷史 K 線不足：11"
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "error": "完整歷史 K 線不足：2"
     }
   ]
 }
