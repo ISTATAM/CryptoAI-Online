@@ -1,6 +1,6 @@
 {
   "version": "V9-4",
-  "updated_at_utc": "2026-12-18T05:33:34.239629+00:00",
+  "updated_at_utc": "2026-12-19T05:24:47.548014+00:00",
   "rules": {
     "initial_capital_usdt": 100.0,
     "max_positions_per_exit_time": 5,
@@ -9,34 +9,33 @@
   },
   "total_signals": 549,
   "status_counts": {
-    "CLOSED": 544,
-    "WAIT_EXIT": 5
+    "CLOSED": 549
   },
-  "closed_trades": 544,
+  "closed_trades": 549,
   "performance_by_cost": {
     "0.2%": {
-      "final_capital_usdt": 88.128,
-      "total_return_pct": -11.872,
+      "final_capital_usdt": 92.9605,
+      "total_return_pct": -7.0395,
       "max_drawdown_pct": -26.601,
-      "trades_used": 211,
-      "win_rate_pct": 47.9779,
-      "average_trade_return_pct": 0.2602
+      "trades_used": 216,
+      "win_rate_pct": 48.0874,
+      "average_trade_return_pct": 0.3077
     },
     "0.3%": {
-      "final_capital_usdt": 84.4753,
-      "total_return_pct": -15.5247,
+      "final_capital_usdt": 89.023,
+      "total_return_pct": -10.977,
       "max_drawdown_pct": -29.1479,
-      "trades_used": 211,
-      "win_rate_pct": 46.6912,
-      "average_trade_return_pct": 0.1602
+      "trades_used": 216,
+      "win_rate_pct": 46.8124,
+      "average_trade_return_pct": 0.2077
     },
     "0.5%": {
-      "final_capital_usdt": 77.6096,
-      "total_return_pct": -22.3904,
+      "final_capital_usdt": 81.6325,
+      "total_return_pct": -18.3675,
       "max_drawdown_pct": -33.9854,
-      "trades_used": 211,
-      "win_rate_pct": 44.1176,
-      "average_trade_return_pct": -0.0398
+      "trades_used": 216,
+      "win_rate_pct": 44.2623,
+      "average_trade_return_pct": 0.0077
     }
   }
 }
