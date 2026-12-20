@@ -1,76 +1,72 @@
 {
   "version": "V9-2",
-  "recorded_at_utc": "2026-12-19T05:22:57.307041+00:00",
+  "recorded_at_utc": "2026-12-20T05:12:58.287095+00:00",
   "interval": "1d",
   "threshold": 0.7,
-  "liquid_symbols": 145,
-  "successful_scans": 142,
-  "failures": 3,
-  "new_signal_candidates": 0,
+  "liquid_symbols": 107,
+  "successful_scans": 105,
+  "failures": 2,
+  "new_signal_candidates": 2,
   "top_predictions": [
     {
+      "symbol": "WOOUSDT",
+      "ai_score": 0.822472999574474,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "ai_score": 0.7338225138967504,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "ATUSDT",
+      "ai_score": 0.6857762080937149,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "ai_score": 0.655843795172126,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "ai_score": 0.6075931042392722,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "ai_score": 0.6066852953019939,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "IQUSDT",
+      "ai_score": 0.5963535577225346,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "ai_score": 0.5954964026335552,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
+      "symbol": "GALAUSDT",
+      "ai_score": 0.5932887778239964,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
+    },
+    {
       "symbol": "LISTAUSDT",
-      "ai_score": 0.6870044522130208,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "GENIUSUSDT",
-      "ai_score": 0.6394670020145252,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "REUSDT",
-      "ai_score": 0.619492240021669,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "MMTUSDT",
-      "ai_score": 0.615162055179391,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "SOXSBUSDT",
-      "ai_score": 0.6130246013610445,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "FFUSDT",
-      "ai_score": 0.5999236577930478,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "FILUSDT",
-      "ai_score": 0.593742573924249,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "WCTUSDT",
-      "ai_score": 0.5797740751956127,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "ai_score": 0.5604672932752136,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
-    },
-    {
-      "symbol": "VIRTUALUSDT",
-      "ai_score": 0.5590030130734471,
-      "signal_open_time": "2026-12-18 00:00:00+00:00"
+      "ai_score": 0.5898220271833902,
+      "signal_open_time": "2026-12-19 00:00:00+00:00"
     }
   ],
   "failed_symbols": [
     {
       "symbol": "ANTBUSDT",
-      "error": "完整歷史 K 線不足：30"
+      "error": "完整歷史 K 線不足：31"
     },
     {
       "symbol": "MONUSDT",
-      "error": "完整歷史 K 線不足：17"
-    },
-    {
-      "symbol": "PREDICTUSDT",
-      "error": "完整歷史 K 線不足：8"
+      "error": "完整歷史 K 線不足：18"
     }
   ]
 }
