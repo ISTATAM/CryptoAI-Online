@@ -1,6 +1,6 @@
 {
   "version": "V9-4",
-  "updated_at_utc": "2026-12-20T05:14:01.499964+00:00",
+  "updated_at_utc": "2026-12-21T05:51:11.270918+00:00",
   "rules": {
     "initial_capital_usdt": 100.0,
     "max_positions_per_exit_time": 5,
@@ -10,7 +10,7 @@
   "total_signals": 551,
   "status_counts": {
     "CLOSED": 549,
-    "WAIT_ENTRY": 2
+    "WAIT_EXIT": 2
   },
   "closed_trades": 549,
   "performance_by_cost": {
