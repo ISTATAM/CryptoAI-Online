@@ -1,72 +1,76 @@
 {
   "version": "V9-2",
-  "recorded_at_utc": "2026-12-21T05:49:52.585206+00:00",
+  "recorded_at_utc": "2026-12-22T06:48:54.942998+00:00",
   "interval": "1d",
   "threshold": 0.7,
-  "liquid_symbols": 121,
-  "successful_scans": 119,
-  "failures": 2,
-  "new_signal_candidates": 0,
+  "liquid_symbols": 136,
+  "successful_scans": 133,
+  "failures": 3,
+  "new_signal_candidates": 2,
   "top_predictions": [
     {
-      "symbol": "FORMUSDT",
-      "ai_score": 0.6465769526151813,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
+      "symbol": "INITUSDT",
+      "ai_score": 0.7021007669841014,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
+    },
+    {
+      "symbol": "ZKUSDT",
+      "ai_score": 0.7009676402912967,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
     },
     {
       "symbol": "ONDOUSDT",
-      "ai_score": 0.6266534428571078,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
+      "ai_score": 0.6690199680719341,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
+    },
+    {
+      "symbol": "VANAUSDT",
+      "ai_score": 0.6603899809625374,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
+    },
+    {
+      "symbol": "PLUMEUSDT",
+      "ai_score": 0.6572833736522186,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "ai_score": 0.655159942167221,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
+    },
+    {
+      "symbol": "DYMUSDT",
+      "ai_score": 0.6419337747273361,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
+    },
+    {
+      "symbol": "ATUSDT",
+      "ai_score": 0.6415589850243997,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
     },
     {
       "symbol": "XAUTUSDT",
-      "ai_score": 0.6224456467615028,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
+      "ai_score": 0.6292629841985248,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
     },
     {
-      "symbol": "FETUSDT",
-      "ai_score": 0.6101821336662496,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
-    },
-    {
-      "symbol": "PAXGUSDT",
-      "ai_score": 0.6082037282709764,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
-    },
-    {
-      "symbol": "0GUSDT",
-      "ai_score": 0.5830820333570785,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
-    },
-    {
-      "symbol": "EWYBUSDT",
-      "ai_score": 0.5803009586547011,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
-    },
-    {
-      "symbol": "GOOGLBUSDT",
-      "ai_score": 0.5800962430522814,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
-    },
-    {
-      "symbol": "WOOUSDT",
-      "ai_score": 0.5799589580708516,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
-    },
-    {
-      "symbol": "OPUSDT",
-      "ai_score": 0.5725995657953724,
-      "signal_open_time": "2026-12-20 00:00:00+00:00"
+      "symbol": "FUSDT",
+      "ai_score": 0.6134602693754165,
+      "signal_open_time": "2026-12-21 00:00:00+00:00"
     }
   ],
   "failed_symbols": [
     {
       "symbol": "ANTBUSDT",
-      "error": "完整歷史 K 線不足：32"
+      "error": "完整歷史 K 線不足：33"
     },
     {
       "symbol": "MONUSDT",
-      "error": "完整歷史 K 線不足：19"
+      "error": "完整歷史 K 線不足：20"
+    },
+    {
+      "symbol": "MINIMAXBUSDT",
+      "error": "完整歷史 K 線不足：21"
     }
   ]
 }
