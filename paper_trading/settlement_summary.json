@@ -1,14 +1,14 @@
 {
   "version": "V9-3",
-  "settled_at_utc": "2026-12-22T06:50:22.538679+00:00",
+  "settled_at_utc": "2026-12-23T06:12:22.994643+00:00",
   "entry_updates": 0,
   "closed_updates": 0,
-  "waiting_entry": 2,
-  "waiting_exit": 0,
+  "waiting_entry": 0,
+  "waiting_exit": 2,
   "already_closed": 551,
   "status_counts": {
     "CLOSED": 551,
-    "WAIT_ENTRY": 2
+    "WAIT_EXIT": 2
   },
   "statistics": {
     "closed_trades": 551,
