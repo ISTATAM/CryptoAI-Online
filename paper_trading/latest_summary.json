@@ -1,72 +1,72 @@
 {
   "version": "V9-2",
-  "recorded_at_utc": "2026-12-25T06:17:23.293650+00:00",
+  "recorded_at_utc": "2026-12-26T06:05:03.943423+00:00",
   "interval": "1d",
   "threshold": 0.7,
-  "liquid_symbols": 130,
-  "successful_scans": 128,
+  "liquid_symbols": 111,
+  "successful_scans": 109,
   "failures": 2,
-  "new_signal_candidates": 1,
+  "new_signal_candidates": 0,
   "top_predictions": [
     {
-      "symbol": "GALAUSDT",
-      "ai_score": 0.7354856131888984,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
+      "symbol": "CATIUSDT",
+      "ai_score": 0.6510434181364092,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
+    },
+    {
+      "symbol": "FORMUSDT",
+      "ai_score": 0.6383219035216826,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
     },
     {
       "symbol": "TRXUSDT",
-      "ai_score": 0.6485759325957603,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
+      "ai_score": 0.605758920871346,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
+    },
+    {
+      "symbol": "ATUSDT",
+      "ai_score": 0.5936302581550599,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
+    },
+    {
+      "symbol": "BATUSDT",
+      "ai_score": 0.5930246079551892,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
     },
     {
       "symbol": "XAUTUSDT",
-      "ai_score": 0.6081352344868067,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
+      "ai_score": 0.5667160584420609,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
     },
     {
-      "symbol": "USUALUSDT",
-      "ai_score": 0.6055271536225937,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
+      "symbol": "WBTCUSDT",
+      "ai_score": 0.5582284443597203,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
     },
     {
-      "symbol": "DIAUSDT",
-      "ai_score": 0.5927962443810265,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
+      "symbol": "SUPERUSDT",
+      "ai_score": 0.5567080937990876,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
     },
     {
-      "symbol": "BABYUSDT",
-      "ai_score": 0.5809993002923158,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
+      "symbol": "BTCUSDT",
+      "ai_score": 0.5489637786159828,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
     },
     {
-      "symbol": "PAXGUSDT",
-      "ai_score": 0.5809792034434235,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
-    },
-    {
-      "symbol": "KORUBUSDT",
-      "ai_score": 0.5781230584353976,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
-    },
-    {
-      "symbol": "MEGAUSDT",
-      "ai_score": 0.5769061734531039,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
-    },
-    {
-      "symbol": "BEAMXUSDT",
-      "ai_score": 0.5738170113392395,
-      "signal_open_time": "2026-12-24 00:00:00+00:00"
+      "symbol": "XRPUSDT",
+      "ai_score": 0.545425935970342,
+      "signal_open_time": "2026-12-25 00:00:00+00:00"
     }
   ],
   "failed_symbols": [
     {
-      "symbol": "ANTBUSDT",
-      "error": "完整歷史 K 線不足：36"
+      "symbol": "MONUSDT",
+      "error": "完整歷史 K 線不足：24"
     },
     {
-      "symbol": "MONUSDT",
-      "error": "完整歷史 K 線不足：23"
+      "symbol": "ANTBUSDT",
+      "error": "完整歷史 K 線不足：37"
     }
   ]
 }
